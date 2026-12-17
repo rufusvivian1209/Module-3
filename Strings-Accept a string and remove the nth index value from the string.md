@@ -15,8 +15,20 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+def remove(s):
+    n = int(input("Enter index to remove: "))
+    a = ""
 
+    for i in range(len(s)):
+        if i != n:
+            a += s[i]
+
+    return a
+
+s = input("Enter a string: ")
+print("String after removing character:", remove(s))
 ## Output
+<img width="1920" height="1080" alt="Screenshot (119)" src="https://github.com/user-attachments/assets/04483912-f27f-4348-b9e5-7e0f08fb0ce3" />
 
 ## Result
+Thus, the Python program to remove a character at a specified index from a given string using a for loop was successfully executed, and the desired output was obtained.
